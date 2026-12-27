@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>市潮 · A 股市场研判</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="wrap nav"><div class="brand"><svg width="36" height="36" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="#2859eb"/><path d="M7 27C18 27 17 12 32 12M7 20C14 20 14 9 23 9M16 31C23 30 24 19 33 19" stroke="white" stroke-width="3.5" stroke-linecap="round"/></svg>市潮 <small>Market Lens</small></div>
+<nav><a href="#top">研判工作台</a><a href="#evidence">证据库</a><a href="#switch">状态推演</a></nav><div class="flex"></div><button id="about">研判方法</button><button class="outline" id="export"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>导出研报</button></div></header>
+<main class="wrap" id="top">
+<div class="intro row"><h1>A 股市场研判</h1><span class="tag">历史复盘</span><div class="flex"></div><span class="muted" id="asof"></span></div>
+<form id="query"><div class="ask row"><svg width="25" height="25" viewBox="0 0 24 24" fill="#355dea"><path d="M10 3Q11.4 11 20 13Q11.4 14 10 23Q8 14 0 13Q8 11 10 3M19 0Q19.6 4.5 24 5Q19.6 5.9 19 10Q18 6 14 5Q18 4 19 0"/></svg><input id="question" aria-label="输入研究问题" placeholder="问市潮，例如「为什么沪指收涨，个股却没有普涨？」" maxlength="160" autocomplete="off"><button class="primary">开始研判 <span>↗</span></button></div>
+<div class="filters row"><select id="index" aria-label="研究指数"></select><select id="start" aria-label="区间起始"></select>至<select id="end" aria-label="区间结束"></select><div class="flex"></div><span class="try">追问</span><div class="quick" id="quick"></div></div></form>
+<div role="alert" id="warn" hidden></div>
+<div id="report"></div>
+<footer>市潮 Market Lens &nbsp; / &nbsp; 仅供历史研究，数据来自公开收盘报道。非实时行情，不构成投资建议。</footer>
+</main>
+<dialog id="drawer"><div class="row"><b id="dt"></b><div class="flex"></div><button id="close" aria-label="关闭">×</button></div><div id="body"></div></dialog>
+<script src="data.js"></script><script src="engine.js"></script><script src="app.js"></script></body></html>
